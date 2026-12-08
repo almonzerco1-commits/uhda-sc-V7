@@ -1,0 +1,11 @@
+{
+  "appId": "com.jdco.uhad",
+  "appName": "العُهد",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
